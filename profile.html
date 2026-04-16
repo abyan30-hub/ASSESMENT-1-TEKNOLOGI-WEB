@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Falah Dinarabyan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background: #0f172a; color: white; }
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+   <header class="sticky top-0 z-[100] w-full px-4 py-4">
+    <nav class="container mx-auto max-w-6xl">
+        <div class="bg-slate-900/70 backdrop-blur-xl border border-white/10 px-6 py-3 rounded-2xl flex justify-between items-center shadow-2xl">
+            
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center overflow-hidden shadow-lg shadow-blue-500/20">
+                    <img src="logo-kamu.png" alt="Logo" class="w-full h-full object-contain">
+                </div>
+           <span class="text-xl font-black tracking-tighter text-white uppercase hidden sm:block">
+              My <span class="text-blue-500">Portofolio</span>
+            </span>
+            </a>
+
+           <ul class="flex items-center space-x-2">
+                <li><a href="index.html" class="px-4 py-2 rounded-xl text-sm font-bold hover:bg-white/5 transition">Home</a></li>
+                <li><a href="profile.html" class="px-4 py-2 rounded-xl text-sm font-bold bg-blue-600 text-white shadow-md shadow-blue-600/20 transition">Profile</a></li>
+                <li><a href="projects.html" class="px-4 py-2 rounded-xl text-sm font-bold hover:bg-white/5 transition">Projects</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+    <main class="container mx-auto px-6 py-16 flex-grow">
+        <h2 class="text-3xl font-black mb-10 border-l-4 border-blue-500 pl-4">BIODATA <span class="text-blue-500">MAHASISWA</span></h2>
+        
+        <div class="grid md:grid-cols-2 gap-10 items-center mb-16">
+            <div class="glass rounded-2xl overflow-hidden shadow-xl">
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-blue-600/30">
+                        <tr>
+                            <th class="p-4 text-blue-300">Kategori</th>
+                            <th class="p-4 text-blue-300">Data Diri</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/10">
+                        <tr><td class="p-4 font-semibold">Nama Lengkap</td><td class="p-4 text-gray-300">Falah Dinarabyan</td></tr>
+                        <tr><td class="p-4 font-semibold">NIM</td><td class="p-4 text-gray-300">2510120007</td></tr>
+                        <tr><td class="p-4 font-semibold">Jurusan</td><td class="p-4 text-gray-300">Sistem Informasi</td></tr>
+                        <tr><td class="p-4 font-semibold">Kampus</td><td class="p-4 text-gray-300">Universitas Ary Ginanjar</td></tr>
+                        <tr><td class="p-4 font-semibold">Hobi</td><td class="p-4 text-gray-300 italic">Music, Coding, Reading</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+          <div class="text-center">
+    <img src="foto-biodata.jpg" alt="Foto Biodata" 
+         class="rounded-2xl border-4 border-white/5 shadow-2xl mx-auto w-full max-w-sm transition duration-500 hover:scale-105">
+
+        </div>
+        </div>
+
+        <section class="max-w-4xl">
+            <h3 class="text-2xl font-bold mb-6 text-white flex items-center">
+                <span class="bg-blue-500 w-8 h-1 mr-3 rounded-full"></span> My Story
+            </h3>
+            <div class="glass p-8 rounded-3xl leading-relaxed text-gray-300 space-y-4">
+                <p>
+                    Lahir dan besar dengan rasa ingin tahu yang tinggi, perjalanan saya dimulai dari ketertarikan sederhana pada bagaimana sebuah perangkat teknologi bekerja. Sejak kecil, saya selalu terpaku pada layar komputer, mencoba memahami logika di balik permainan dan aplikasi yang saya gunakan sehari-hari.
+                </p>
+                <p>
+                    Seiring berjalannya waktu, minat tersebut berkembang menjadi ambisi profesional. Memasuki dunia perkuliahan di <strong>Universitas Ary Ginanjar</strong> sebagai mahasiswa <strong>Sistem Informasi</strong>, saya mulai mengasah kemampuan teknis mulai dari pemrograman Java hingga manajemen database menggunakan PostgreSQL.
+                </p>
+                <p>
+                    Saat ini, saya fokus mengembangkan diri di bidang <em>technopreneurship</em> dan UI/UX design. Bagi saya, teknologi bukan hanya sekadar baris kode, melainkan sebuah media untuk membangun solusi yang dapat membantu banyak orang di masa depan.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="p-10 text-center text-gray-600 border-t border-white/5">
+        &copy; 2026 Falah Dinarabyan
+    </footer>
+
+</body>
+</html>
